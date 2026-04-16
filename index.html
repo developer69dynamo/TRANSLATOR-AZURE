@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajeet Translator Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-left">
+        <div class="brand-row">
+          <span class="brand-pill">Azure Translator</span>
+          <span class="brand-pill light">By Abhav</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-line">Translate Smarter</span>
+          <span class="title-line gradient-text">with Abhav</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          <span id="typedText"></span>
+          <span class="cursor">|</span>
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <div class="mini-card float-card">
+          <div class="mini-dot"></div>
+          <div>
+            <strong>Live Translation</strong>
+            <p>Fast, clean and modern interface</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel left-panel">
+        <div class="panel-header">
+          <h2>Translator Settings</h2>
+          <p>Enter your Azure key, location and content.</p>
+        </div>
+
+        <div class="field">
+          <label for="apiKey">Azure Key</label>
+          <input type="password" id="apiKey" placeholder="Enter your Azure subscription key" />
+        </div>
+
+        <div class="field">
+          <label for="region">Azure Region / Location</label>
+          <input type="text" id="region" placeholder="Example: eastus" />
+        </div>
+
+        <div class="double-grid">
+          <div class="field">
+            <label for="fromLang">From</label>
+            <select id="fromLang">
+              <option value="">Auto Detect</option>
+              <option value="en">English</option>
+              <option value="hi">Hindi</option>
+              <option value="fr">French</option>
+              <option value="es">Spanish</option>
+              <option value="de">German</option>
+              <option value="ar">Arabic</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+              <option value="ja">Japanese</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="toLang">To</label>
+            <select id="toLang">
+              <option value="hi">Hindi</option>
+              <option value="en">English</option>
+              <option value="fr">French</option>
+              <option value="es">Spanish</option>
+              <option value="de">German</option>
+              <option value="ar">Arabic</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+              <option value="ja">Japanese</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="inputText">Text to Translate</label>
+          <textarea id="inputText" rows="8" placeholder="Type or paste your text here..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="fileInput">Upload .txt File</label>
+          <label class="upload-area" for="fileInput">
+            <input type="file" id="fileInput" accept=".txt" />
+            <div class="upload-icon">+</div>
+            <div class="upload-text">
+              <strong>Select text file</strong>
+              <span id="fileName">No file selected</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="action-row">
+          <button id="translateBtn" class="btn btn-primary">
+            <span>Translate Now</span>
+          </button>
+          <button id="clearBtn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="panel right-panel">
+        <div class="panel-header result-top">
+          <div>
+            <h2>Translated Result</h2>
+            <p>Beautiful output section by Abhav.</p>
+          </div>
+          <button id="copyBtn" class="copy-btn" type="button">Copy</button>
+        </div>
+
+        <div class="result-wrap">
+          <textarea id="outputText" rows="16" readonly placeholder="Translated output appears here..."></textarea>
+        </div>
+
+        <div class="footer-note">
+          Crafted with style by <span>Abhav</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
